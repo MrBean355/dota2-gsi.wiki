@@ -3,7 +3,7 @@ We need to set up the Dota 2 client so that it sends data to our program.
 ## 1. Add the launch option
 Add the `-gamestateintegration` [launch option](https://help.steampowered.com/en/faqs/view/7D01-D2DD-D75E-2955) to Dota 2 through Steam.
 
-**Note**: Valve has noted that using Game State Integration may have an impact on the framerate while playing Dota 2. You may need to disable GSI (by removing the launch option) if your game is negatively impacted.
+**Note**: Valve has mentioned that using Game State Integration may have a negative impact on the game's framerate. You may need to disable GSI (by removing the launch option) if your game is negatively affected.
 
 ## 2. Create a GSI config file
 1. Navigate to your Dota 2 installation folder, for example: `C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta`.
