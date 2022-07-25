@@ -34,7 +34,7 @@ Add the `-gamestateintegration` [launch option](https://help.steampowered.com/en
 ```
 5. Save and close the file.
 
-**Note**: You can (and should) customize this configuration to meet your program's needs.
+**Note**: You can (and should) customize this configuration to meet your program's needs. Most of the default values from above will be fine. However, you should review the `data` section below, to choose which data you would like to receive from Dota.
 - `uri` - The URL and port that Dota will send the data to. This will probably be "http://localhost" in most cases, where your program will be running on the same machine as the Dota client. The port (`44444`) can be changed to any valid port number; just remember to use this same number when using the library!
 - `timeout` - If your program isn't running, Dota will timeout while trying to send data to the URL. The timeout is the duration (in seconds) that Dota waits before retrying the request.
 - `buffer` - Dota will collect events for this many seconds to report a bigger delta. _This is not applicable for this library_.
