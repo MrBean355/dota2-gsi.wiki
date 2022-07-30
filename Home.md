@@ -3,7 +3,7 @@ Welcome!
 Have a look at the side menu to see the available Wiki pages.
 
 ## About the library
-This is a JVM library that **aims to make working with Dota 2's Game State Integration simple**. Game State Integration (GSI) is a feature built into Dota 2 that allows us to ask Dota to periodically send us information on the current game state. You can find more information on [Valve's Developer Wiki for CS:GO](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration); the same applies to Dota 2.
+This is a JVM library that **aims to make working with Dota 2's Game State Integration simple**. Game State Integration (GSI) is a feature built into Dota 2 that allows us to ask Dota to periodically send us information on the current game state. You can find more information on [Valve's Developer Wiki for CS:GO](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration) - the same applies to Dota 2.
 
 In the simplest terms, the library starts up a local server which listens for game state information from the Dota 2 client. It then deserializes this JSON data into type-safe objects for developers to work with.
 
