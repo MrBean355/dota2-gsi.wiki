@@ -1,0 +1,64 @@
+## Add the dependency
+Using your build system (e.g. Gradle, Maven), add the library's published JAR as a dependency.
+
+Replace the `x.x.x` version with the latest stable one, as listed on [Maven Central](https://search.maven.org/artifact/com.github.mrbean355/dota2-gsi).
+
+### Gradle example
+```groovy
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation "com.github.mrbean355:dota2-gsi:x.x.x"
+}
+```
+
+### Maven example
+```xml
+<dependency>
+    <groupId>com.github.mrbean355</groupId>
+    <artifactId>dota2-gsi</artifactId>
+    <version>x.x.x</version>
+</dependency>
+```
+
+## Sample code
+_Note: make sure you have [set up Dota 2](https://github.com/MrBean355/dota2-gsi/wiki/Dota-2-Setup) first!_
+
+### Kotlin example
+```kotlin
+fun main() {
+    // Create a server which listens on the port configured during Dota setup:
+    GameStateServer(44444)
+        // Register one or more listeners: 
+        .setPlayingListener { gameState ->
+            // Do something with the received gameState object:
+            val clockTime = gameState.map?.clockTime
+            println("The clock time is $clockTime seconds.")
+        }
+        // Start the server, blocking the thread so the program doesn't immediately exit:
+        .start() // Alternatively startAsync() will not block the thread.
+}
+```
+
+### Java example
+```java
+public static void main(String[] args) {
+    // Create a server which listens on the port configured during Dota setup:
+    GameStateServer.create(44444)
+            // Register one or more listeners: 
+            .setPlayingListener(gameState -> {
+                // Do something with the received gameState object:
+                if (gameState.getMap() != null) {
+                    int clockTime = gameState.getMap().getClockTime();
+                    System.out.println("The clock time is " + clockTime + " seconds.");
+                }
+            })
+            // Start the server, blocking the thread so the program doesn't immediately exit:
+            .start(); // Alternatively startAsync() will not block the thread.
+}
+```
+
+## Full documentation
+There are many game objects (e.g. `Hero`) available with their own properties! Explore the [complete public API with documentation](https://mrbean355.github.io/dota2-gsi) online.
