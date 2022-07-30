@@ -1,3 +1,6 @@
+## Introduction
+**The library distinguishes between the Dota client playing a match and spectating a match**. The available data is significantly different in these two cases, so different objects are available to you. For example, when the client is playing a match, data is only available for the player and their hero (i.e. no data is available on other players or heroes). However, when the client is spectating a match, data is available for all players and heroes in the match.
+
 ## Add the dependency
 Using your build system (e.g. Gradle, Maven), add the library's published JAR as a dependency.
 
