@@ -1,7 +1,7 @@
 ## Add the dependency
 Using your build system (e.g. Gradle, Maven), add the library's published JAR as a dependency.
 
-Replace the `x.x.x` version with the latest stable one, as listed on [Maven Central](https://search.maven.org/artifact/com.github.mrbean355/dota2-gsi).
+**Note:** Replace the `x.x.x` part with the latest version number: [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.mrbean355/dota2-gsi/badge.png)](https://search.maven.org/artifact/com.github.mrbean355/dota2-gsi)
 
 ### Gradle example
 ```groovy
@@ -24,7 +24,7 @@ dependencies {
 ```
 
 ## Sample code
-_Note: make sure you have [set up Dota 2](https://github.com/MrBean355/dota2-gsi/wiki/Dota-2-Setup) first!_
+**Note**: Make sure you have [set up Dota 2](https://github.com/MrBean355/dota2-gsi/wiki/Dota-2-Setup) first!
 
 ### Kotlin example
 ```kotlin
