@@ -47,19 +47,22 @@ fun main() {
 
 ### Java example
 ```java
-public static void main(String[] args) {
-    // Create a server which listens on the port configured during Dota setup:
-    GameStateServer.create(44444)
-            // Register one or more listeners: 
-            .setPlayingListener(gameState -> {
-                // Do something with the received gameState object:
-                if (gameState.getMap() != null) {
-                    int clockTime = gameState.getMap().getClockTime();
-                    System.out.println("The clock time is " + clockTime + " seconds.");
-                }
-            })
-            // Start the server, blocking the thread so the program doesn't immediately exit:
-            .start(); // Alternatively startAsync() will not block the thread.
+public class GsiDemo {
+
+    public static void main(String[] args) {
+        // Create a server which listens on the port configured during Dota setup:
+        GameStateServer.create(44444)
+                // Register one or more listeners: 
+                .setPlayingListener(gameState -> {
+                    // Do something with the received gameState object:
+                    if (gameState.getMap() != null) {
+                        int clockTime = gameState.getMap().getClockTime();
+                        System.out.println("The clock time is " + clockTime + " seconds.");
+                    }
+                })
+                // Start the server, blocking the thread so the program doesn't immediately exit:
+                .start(); // Alternatively startAsync() will not block the thread.
+    }
 }
 ```
 
