@@ -68,3 +68,27 @@ public class GsiDemo {
 
 ## Full documentation
 There are many game objects (e.g. `Hero`) available with their own properties! Explore the [complete public API with documentation](https://mrbean355.github.io/dota2-gsi) online.
+
+## Snapshots
+Snapshots of the next library version are also published to Maven Central. You can use them in your project as well, but are likely to be unstable. Include the snapshot repository and dependency:
+```groovy
+repositories {
+    maven {
+        url 'https://oss.sonatype.org/content/repositories/snapshots/'
+    }
+}
+
+dependencies {
+    // Check this Maven Central page for the latest snapshot version:
+    // https://oss.sonatype.org/content/repositories/snapshots/com/github/mrbean355/dota2-gsi/
+    implementation "com.github.mrbean355:dota2-gsi:x.x.x-SNAPSHOT"
+}
+
+// This is needed to tell Gradle to always check for new uploads of the snapshot.
+// Without this, Gradle will only check once per day.
+configurations.configureEach {
+    resolutionStrategy {
+        cacheChangingModulesFor(0, "seconds")
+    }
+}
+```
