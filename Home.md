@@ -7,7 +7,7 @@ This is a JVM library that **aims to make working with Dota 2's Game State Integ
 
 In the simplest terms, the library starts up a local server which listens for game state information from the Dota 2 client. It then deserializes this JSON data into type-safe objects for developers to work with.
 
-Why use a library for this? The JSON data that Dota sends can vary significantly in structure, which makes simple parsing very tricky. Specifically, the structure is different when the Dota client is playing a match compared to when it is spectating a match. This library aims to remove this worry from the developer, and simply exposes type-safe objects to work with.
+**Why use a library for this?** The JSON data that Dota sends can vary significantly in structure, which makes simple parsing very tricky. Specifically, the structure is different when the Dota client is playing a match compared to when it is spectating a match. This library aims to remove this worry from the developer, and simply exposes type-safe objects to work with.
 
 ## Feedback
 Feedback on the library is always welcomed and appreciated! Whether it's bug reports, suggestions, or even just questions, please let me know by creating an [issue](https://github.com/MrBean355/dota2-gsi/issues) or [discussion](https://github.com/MrBean355/dota2-gsi/discussions) on this GitHub repository.
