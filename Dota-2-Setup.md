@@ -51,3 +51,4 @@ Add the `-gamestateintegration` [launch option](https://help.steampowered.com/en
   - `buildings` - Information about the teams' buildings (e.g. health).
   - `draft` - Information about the ongoing draft (e.g. picks, bans).
   - `wearables` - Information about the cosmetics equipped on the heroes (i.e. identifier).
+  - `events` - Information about generic events that have recently happened (e.g. killing Roshan, players tipping).
