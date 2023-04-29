@@ -29,6 +29,7 @@ Add the `-gamestateintegration` [launch option](https://help.steampowered.com/en
         "buildings"     "1"
         "draft"         "1"
         "wearables"     "1"
+        "events"        "1"
     }
 }
 ```
