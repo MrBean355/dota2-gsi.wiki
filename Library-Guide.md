@@ -74,7 +74,7 @@ Snapshots of the next library version are also published to Maven Central. You c
 ```groovy
 repositories {
     maven {
-        url 'https://oss.sonatype.org/content/repositories/snapshots/'
+        url 'https://central.sonatype.com/repository/maven-snapshots/'
     }
 }
 
